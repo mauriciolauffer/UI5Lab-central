@@ -49,7 +49,7 @@
     "ui5lab-wordcloud": "~1.0.1"
   },
   "devDependencies": {
-    "@ui5/cli": "^1.4.2",
+    "@ui5/cli": "^1.14.0",
     "command-line-args": "^5.1.1",
     "eslint": "^5.16.0",
     "fs-extra": "^7.0.1",
